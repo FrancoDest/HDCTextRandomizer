@@ -86,9 +86,6 @@ Consejo: prueba diferentes seeds para variar tono, personaje y escenario.
 - `n_gram_size` al crear `HDStoryGenerator(n_gram_size=3)`: mayor `n` aumenta coherencia local pero necesita más corpus para cubrir combinaciones.
 - `beta` en `generate_story`: controla cuánto pesa la similitud coseno (mayor beta = más sesgo hacia similitud, menor = más aleatoriedad basada en frecuencia).
 
-### Dependencias
-Archivo `requirements.txt` incluido. Instalación recomendada con `pip install -r requirements.txt`.
-
 ### Archivos importantes
 - `entrenador.py` — crea `hdc_fairy_tales.pkl`
 - `sopa.py` — núcleo del generador (`HDStoryGenerator`)
